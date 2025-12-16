@@ -1,0 +1,4 @@
+symbol,type,quantity,price
+BTC,BUY,2,234567890
+BTC,SELL,1,234567890
+ETH,BUY,5,45679
